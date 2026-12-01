@@ -13,13 +13,13 @@
   {
     "city": "'s-Gravenhage",
     "type_of_room": "Unfurnished",
-    "count": 583,
-    "median_reg_days": 1348.0,
-    "mean_reg_days": 1389.8456260720411,
+    "count": 597,
+    "median_reg_days": 1358.0,
+    "mean_reg_days": 1390.3752093802345,
     "min_reg_days": 113,
     "max_reg_days": 4142,
     "median_reactions": 56.0,
-    "pct_priority": 61.74957118353345
+    "pct_priority": 61.30653266331658
   },
   {
     "city": "'s-Gravenhage",
@@ -46,13 +46,13 @@
   {
     "city": "Amstelveen",
     "type_of_room": "Unfurnished",
-    "count": 314,
-    "median_reg_days": 2077.0,
-    "mean_reg_days": 2028.4012738853503,
+    "count": 323,
+    "median_reg_days": 2080.0,
+    "mean_reg_days": 2045.5356037151703,
     "min_reg_days": 61,
     "max_reg_days": 4600,
-    "median_reactions": 53.0,
-    "pct_priority": 14.64968152866242
+    "median_reactions": 54.0,
+    "pct_priority": 14.241486068111456
   },
   {
     "city": "Amstelveen",
@@ -79,24 +79,24 @@
   {
     "city": "Amsterdam",
     "type_of_room": "Unfurnished",
-    "count": 1426,
+    "count": 1456,
     "median_reg_days": 1858.5,
-    "mean_reg_days": 1863.1900420757363,
+    "mean_reg_days": 1863.9436813186812,
     "min_reg_days": 50,
     "max_reg_days": 5843,
-    "median_reactions": 49.0,
-    "pct_priority": 5.680224403927069
+    "median_reactions": 50.0,
+    "pct_priority": 5.563186813186813
   },
   {
     "city": "Amsterdam",
     "type_of_room": "Upholstered",
-    "count": 29,
-    "median_reg_days": 1596.0,
-    "mean_reg_days": 1514.7931034482758,
+    "count": 30,
+    "median_reg_days": 1596.5,
+    "mean_reg_days": 1524.4333333333334,
     "min_reg_days": 318,
     "max_reg_days": 2562,
-    "median_reactions": 37.0,
-    "pct_priority": 17.24137931034483
+    "median_reactions": 37.5,
+    "pct_priority": 16.666666666666664
   },
   {
     "city": "Amsterdam",
@@ -123,13 +123,13 @@
   {
     "city": "Delft",
     "type_of_room": "Unfurnished",
-    "count": 802,
-    "median_reg_days": 1832.5,
-    "mean_reg_days": 1918.0261845386533,
+    "count": 831,
+    "median_reg_days": 1831.0,
+    "mean_reg_days": 1912.4897713598075,
     "min_reg_days": 15,
     "max_reg_days": 5542,
     "median_reactions": 59.0,
-    "pct_priority": 27.556109725685786
+    "pct_priority": 27.3164861612515
   },
   {
     "city": "Delft",
@@ -156,12 +156,12 @@
   {
     "city": "Deventer",
     "type_of_room": "Unfurnished",
-    "count": 192,
-    "median_reg_days": 913.0,
-    "mean_reg_days": 981.296875,
+    "count": 196,
+    "median_reg_days": 979.0,
+    "mean_reg_days": 988.2908163265306,
     "min_reg_days": 4,
     "max_reg_days": 3160,
-    "median_reactions": 12.5,
+    "median_reactions": 13.5,
     "pct_priority": 0.0
   },
   {
@@ -233,20 +233,20 @@
   {
     "city": "Groningen",
     "type_of_room": "Unfurnished",
-    "count": 471,
-    "median_reg_days": 1344.0,
-    "mean_reg_days": 1335.1613588110404,
+    "count": 485,
+    "median_reg_days": 1346.0,
+    "mean_reg_days": 1338.9340206185566,
     "min_reg_days": 20,
     "max_reg_days": 4404,
-    "median_reactions": 28.0,
+    "median_reactions": 29.0,
     "pct_priority": 0.0
   },
   {
     "city": "Groningen",
     "type_of_room": "Upholstered",
-    "count": 123,
-    "median_reg_days": 710.0,
-    "mean_reg_days": 778.4065040650406,
+    "count": 125,
+    "median_reg_days": 733.0,
+    "mean_reg_days": 788.192,
     "min_reg_days": 19,
     "max_reg_days": 2578,
     "median_reactions": 11.0,
@@ -277,13 +277,13 @@
   {
     "city": "Haarlem",
     "type_of_room": "Unfurnished",
-    "count": 195,
-    "median_reg_days": 1393.0,
-    "mean_reg_days": 1379.9589743589743,
+    "count": 203,
+    "median_reg_days": 1335.0,
+    "mean_reg_days": 1364.2216748768474,
     "min_reg_days": 103,
     "max_reg_days": 3855,
     "median_reactions": 33.0,
-    "pct_priority": 3.5897435897435894
+    "pct_priority": 3.4482758620689653
   },
   {
     "city": "Haarlem",
@@ -321,21 +321,21 @@
   {
     "city": "Hoofddorp",
     "type_of_room": "Unfurnished",
-    "count": 360,
-    "median_reg_days": 832.0,
-    "mean_reg_days": 920.675,
+    "count": 372,
+    "median_reg_days": 840.5,
+    "mean_reg_days": 931.3252688172043,
     "min_reg_days": 8,
     "max_reg_days": 4107,
     "median_reactions": 21.0,
-    "pct_priority": 14.722222222222223
+    "pct_priority": 14.24731182795699
   },
   {
     "city": "Hoofddorp",
     "type_of_room": "Upholstered",
-    "count": 82,
-    "median_reg_days": 855.5,
-    "mean_reg_days": 907.5853658536586,
-    "min_reg_days": 26,
+    "count": 83,
+    "median_reg_days": 849.0,
+    "mean_reg_days": 896.8072289156627,
+    "min_reg_days": 13,
     "max_reg_days": 2886,
     "median_reactions": 9.0,
     "pct_priority": 0.0
@@ -354,13 +354,13 @@
   {
     "city": "Leiden",
     "type_of_room": "Unfurnished",
-    "count": 849,
-    "median_reg_days": 1969.0,
-    "mean_reg_days": 2087.9964664310955,
+    "count": 869,
+    "median_reg_days": 1980.0,
+    "mean_reg_days": 2099.426927502877,
     "min_reg_days": 54,
-    "max_reg_days": 5447,
-    "median_reactions": 64.0,
-    "pct_priority": 22.261484098939928
+    "max_reg_days": 5529,
+    "median_reactions": 65.0,
+    "pct_priority": 21.74913693901036
   },
   {
     "city": "Leiden",
@@ -431,13 +431,13 @@
   {
     "city": "Wageningen",
     "type_of_room": "Furnished",
-    "count": 1506,
-    "median_reg_days": 188.0,
-    "mean_reg_days": 412.98140770252326,
+    "count": 1547,
+    "median_reg_days": 192.0,
+    "mean_reg_days": 420.3141564318035,
     "min_reg_days": 2,
     "max_reg_days": 3969,
     "median_reactions": 8.0,
-    "pct_priority": 55.31208499335989
+    "pct_priority": 53.84615384615385
   },
   {
     "city": "Wageningen",
@@ -453,13 +453,13 @@
   {
     "city": "Wageningen",
     "type_of_room": "Unfurnished",
-    "count": 1488,
-    "median_reg_days": 854.5,
-    "mean_reg_days": 1038.4005376344087,
+    "count": 1526,
+    "median_reg_days": 856.0,
+    "mean_reg_days": 1040.802752293578,
     "min_reg_days": 4,
     "max_reg_days": 4202,
-    "median_reactions": 13.0,
-    "pct_priority": 26.008064516129032
+    "median_reactions": 13.5,
+    "pct_priority": 25.688073394495415
   },
   {
     "city": "Wageningen",
