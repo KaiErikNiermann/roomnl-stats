@@ -41,9 +41,9 @@ def _as_array_f(x: ConvToArrayF) -> ArrayF:
     return x.to_numpy().astype(float)
 
 
-def _gauss_bump(days_to_center: np.ndarray, sigma: float) -> ArrayF:
+def _gauss_bump(days_to_center: ArrayF, sigma: float) -> ArrayF:
     """Smooth 'bump' feature around an anchor date (in days)."""
-    return np.exp(-0.5 * (days_to_center / sigma) ** 2)
+    return np.asarray(np.exp(-0.5 * (days_to_center / sigma) ** 2), dtype=np.float64)
 
 
 def _days_to_anchor(dates: pl.Series, month: int, day: int) -> ArrayF:
@@ -72,7 +72,7 @@ def _erf_np(x: float | np.floating[Any]) -> np.float64:
 
 
 def _typed_vectorize[**Ps, R: np.generic](f: Callable[Ps, R], any_array: ArrayAny) -> NDArray[R]:
-    return np.vectorize(f)(*any_array)  # type: ignore[no-any-return]
+    return np.asarray(np.vectorize(f)(*any_array))
 
 
 # -------------------------- feature engineering --------------------------
